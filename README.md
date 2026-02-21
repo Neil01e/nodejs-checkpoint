@@ -1,0 +1,2 @@
+Node.js Checkpoint
+This project showcases fundamental Node.js concepts through five practical exercises: creating a basic "HELLO WORLD" script, building an HTTP server that runs on port 3000, performing file system operations to create and read files, generating random passwords using the "generate-password" npm package, and implementing email functionality with Nodemailer. Each task demonstrates core Node.js capabilities including working with core modules (http, fs), handling third-party packages, and building simple server-side applications.
